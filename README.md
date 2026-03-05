@@ -12,7 +12,7 @@ Durante o curso, apliquei na prática os seguintes conceitos.
 
 ## Controle de Versionamento
 
-- Adição de alterações à staging area com *git add* (inclusive git add .)
+- Adição de alterações à staging area com *git add* (inclusive *git add .*)
 - Ceiação de commits
 - Gerenciamento do histórico do projeto
 
